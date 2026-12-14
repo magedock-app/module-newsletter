@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Webapi:etc/webapi.xsd">
+    <route url="/V1/magedock/newsletter/subscribers" method="GET">
+        <service class="MageDock\Newsletter\Api\SubscriberManagementInterface" method="getList"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/subscribers/unsubscribe" method="POST">
+        <service class="MageDock\Newsletter\Api\SubscriberManagementInterface" method="unsubscribe"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/subscribers/delete" method="POST">
+        <service class="MageDock\Newsletter\Api\SubscriberManagementInterface" method="delete"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/templates" method="GET">
+        <service class="MageDock\Newsletter\Api\TemplateManagementInterface" method="getList"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/templates/save" method="PUT">
+        <service class="MageDock\Newsletter\Api\TemplateManagementInterface" method="save"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/templates/delete" method="POST">
+        <service class="MageDock\Newsletter\Api\TemplateManagementInterface" method="delete"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/templates/:templateId" method="GET">
+        <service class="MageDock\Newsletter\Api\TemplateManagementInterface" method="get"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/queue" method="GET">
+        <service class="MageDock\Newsletter\Api\QueueManagementInterface" method="getList"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/queue/save" method="PUT">
+        <service class="MageDock\Newsletter\Api\QueueManagementInterface" method="save"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/queue/action" method="POST">
+        <service class="MageDock\Newsletter\Api\QueueManagementInterface" method="runAction"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/queue/:queueId" method="GET">
+        <service class="MageDock\Newsletter\Api\QueueManagementInterface" method="get"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/problems" method="GET">
+        <service class="MageDock\Newsletter\Api\ProblemManagementInterface" method="getList"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/problems/unsubscribe" method="POST">
+        <service class="MageDock\Newsletter\Api\ProblemManagementInterface" method="unsubscribe"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+    <route url="/V1/magedock/newsletter/problems/delete" method="POST">
+        <service class="MageDock\Newsletter\Api\ProblemManagementInterface" method="delete"/>
+        <resources><resource ref="MageDock_Newsletter::newsletter"/></resources>
+    </route>
+</routes>

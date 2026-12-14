@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="MageDock\Newsletter\Api\SubscriberManagementInterface" type="MageDock\Newsletter\Model\SubscriberManagement"/>
+    <preference for="MageDock\Newsletter\Api\TemplateManagementInterface" type="MageDock\Newsletter\Model\TemplateManagement"/>
+    <preference for="MageDock\Newsletter\Api\QueueManagementInterface" type="MageDock\Newsletter\Model\QueueManagement"/>
+    <preference for="MageDock\Newsletter\Api\ProblemManagementInterface" type="MageDock\Newsletter\Model\ProblemManagement"/>
+    <type name="MageDock\Core\Model\ExtensionPool">
+        <arguments>
+            <argument name="extensions" xsi:type="array">
+                <item name="newsletter" xsi:type="object">MageDock\Newsletter\Model\Extension</item>
+            </argument>
+        </arguments>
+    </type>
+</config>
